@@ -1,16 +1,34 @@
-## Hi there 👋
+### Hi, I'm Miuseshare 🎵
 
-<!--
-**AestheticMiuseshare/AestheticMiuseshare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An independent art‑focused creator valuing artistic connotation and cultural depth.
+I create across three dimensions: **music, visuals, and text**.
 
-Here are some ideas to get you started:
+> The visuals lean into simple, subtle elegance. Sometimes restrained, sometimes rich with tension.
+> The music pursues balanced voices, harmonized layers, measured expression.
+> The texts are concise yet resonant, with quiet implication within plain expressions.
+>
+> Holding the spirit of humanity, nature and world music within balance.
+> *AestheticMiuseshare is the brand identifier for this aesthetic system.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> 我是一名注重艺术内涵与文化底蕴的独立创作者，从**音乐、图像、文字**三个维度进行创作。
+> 画面趋向简约淡雅，时而克制内敛，时而饱满富有张力。
+> 音乐追求声部均衡、层次协调、表达有度。
+> 文字简洁而意蕴悠长，寓意蕴藏于朴素表达之中。
+>
+> 于平衡之中承载人文、自然与世界音乐的精神。
+> *AestheticMiuseshare 是这套审美体系的标识品牌。*
+
+🔗 Links
+- Website: https://aestheticmiuseshare.github.io/miuseshare-site-/
+- Spotify: https://open.spotify.com/artist/7vwb1kB95fV6RSojuJN516
+- YouTube: https://youtube.com/channel/UC7-dcWv8guFznVXXn-ao3xw
+- Amazon Music: https://music.amazon.com/artists/B0GX6T9FCY/miuseshare?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_r5osHTDjcuwoHwrpipjo5aVDh
+- SoundCloud: https://on.soundcloud.com/i8S7mP7Zw6oxQs3vo6
+- Huawei Music: https://url.cloud.huawei.com/CFQSfIHxLi
+- Facebook: https://www.facebook.com/share/1K5rAQRpeL/
+- Pinterest: https://pin.it/5AInrhm2f
+- Tumblr: https://www.tumblr.com/miuseshare
+- Apple Music: https://music.apple.com/cn/artist/miuseshare/1896474705
+
+#Miuseshare #AestheticMiuseshare #simpleaesthetic #balancedaesthetic
+#FusionMusic #NarrativeFolk #AtmosphericWorld #ArtMusic #融合音乐 #叙事民谣 #氛围世界乐 #艺术音乐
