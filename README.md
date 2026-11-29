@@ -1,3 +1,29 @@
+# Miuseshare · Static Artist Music Site
+A zero-cost static showcase template for independent music artists, hosted on GitHub Pages.
+
+## ✨ Features
+- Fully mobile-first layout, compatible with OPPO / Chrome and mainstream mobile browsers
+- Butterfly toggle button: side song catalog drawer, click outside to close
+- Auto song list generator: add songs only in `songscatalog.txt`
+- Auto sitemap generation for SEO
+- Support MusicBrainz & Discogs metadata ID binding
+- Built-in text wrap fix for English words, avoid broken word layout bug
+- Cloudflare Web Analytics for real visitor statistics
+- No backend, no database, simple to maintain
+
+## 📌 Who this is for
+Artists, composers and musicians who want a clean, self-owned music page without expensive hosting or complicated CMS.
+You can fork this repo and adapt it for your own works.
+
+## 🎵 How to add new songs
+1. Edit `pages/songscatalog.txt` to add your track info
+2. Fill in MusicBrainz / Discogs release IDs if available
+3. Run the update script, songlist and sitemap will refresh automatically
+4. Commit & push, GitHub Pages deploys the new version
+
+## 🔗 Links
+Live Site: https://aestheticmiuseshare.github.io/miuseshare-site-/
+
 ### Hi, I'm Miuseshare 🎵
 
 An independent art‑focused creator valuing artistic connotation and cultural depth.
