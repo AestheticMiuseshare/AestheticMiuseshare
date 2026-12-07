@@ -37,14 +37,14 @@ I create across three dimensions: **music, visuals, and text**.
 
 ## 🕘 Recent updates
 
-- Homepage butterfly voice card: a short bilingual greeting, recorded voiceover, folds away when it finishes
+- Homepage butterfly voice card: a short bilingual voice greeting, folds away when it finishes
 - 42 pieces in the song catalog, with the list and sitemap generated automatically
 - RSS feed for new releases, readable in Feedly and Inoreader
 - Cloudflare Web Analytics on every page
 
 ## 近期更新
 
-- 首页蝴蝶语音卡：中英双语问候，真人录音，播完自动收起
+- 首页蝴蝶语音卡：中英双语语音问候，播完自动收起
 - 曲目目录 42 首，列表与 sitemap 自动生成
 - 新增 RSS 订阅，可用 Feedly、Inoreader 追更
 - 全站接入 Cloudflare 访问统计
